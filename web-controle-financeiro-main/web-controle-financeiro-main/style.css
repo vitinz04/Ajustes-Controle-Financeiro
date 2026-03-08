@@ -1,0 +1,108 @@
+@import url("https://fonts.googleapis.com/css2?family=Varela+Round&display=swap");
+
+body {
+  background-color: #512da8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-family: "Varela Round", sans-serif;
+  color: #d1c4e9;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 2fr;
+  padding: 10px;
+  gap: 10px;
+  width: 95vw;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+.title {
+  color: #d1c4e9;
+}
+
+.item {
+  padding: 15px;
+  background-color: #e040fb;
+  border-radius: 10px;
+}
+
+h4 {
+  margin: 0;
+  text-transform: uppercase;
+  border-bottom: 1px solid #bbb;
+  padding-bottom: 10px;
+}
+
+.inc-exp-container {
+  background-color: #fff;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.din {
+  font-size: 20px;
+}
+
+.din.positivo {
+  color: #2ecc71;
+}
+
+.din.negativo {
+  color: #c0392b;
+}
+
+input, select {
+  border: 1px solid #dedede;
+  border-radius: 2px;
+  font-size: 16px;
+  padding: 10px;
+  width: 95%;
+  margin: 10px 0;
+}
+
+.btn {
+  cursor: pointer;
+  background-color: #512da8;
+  color: #fff;
+  border: 0;
+  font-size: 18px;
+  padding: 10px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.transacoes {
+  list-style: none;
+  padding: 0;
+}
+
+.transacoes li {
+  background-color: #ffffff;
+  color: #212121;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.transacoes li.positivo {
+  border-right: 7px solid #2ecc71;
+}
+
+.transacoes li.negativo {
+  border-right: 7px solid #c0392b;
+}
+
+.delete-btn {
+  cursor: pointer;
+  background-color: #ff5722;
+  border: 0;
+  color: white;
+  padding: 5px 10px;
+}
